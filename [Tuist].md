@@ -9,6 +9,12 @@ mise는 수백 가지의 개발 도구를 지원한다. <br>
 mise는 개발자 간에 프로젝트 내에서 일반적인 작업을 공유하고 파일 변경 시 작업을 실행하는 것과 같은 작업을 쉽게 만들어준다.
 </details>
 
+<details>
+<summary>$ 란?</summary>
+cmd 예시코드를 보면 $이 붙어있는데, 이는 터미널 명령어 를 나타낸다.
+쉘을 열어서 $을 제외한 명령어를 입력하면된다.
+</details>
+
 > [Getting Started - mise](https://mise.jdx.dev/getting-started.html)
 
 아래 명령어를 입력하여 설치한다.
