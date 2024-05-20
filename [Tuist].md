@@ -171,5 +171,25 @@ let project = Project(
 )
 ```
 
+🔥 Dependency Naming 체크하기
+Git에 Package 예시 참고해서 이름 체크하기
+
+> [예시: TCA git/Package.swift](https://github.com/pointfreeco/swift-composable-architecture/blob/main/Package.swift)
+
+## 6️⃣ Workspace 생성하기
+
+> [Tuist WorkSpace](https://docs.tuist.io/generated/structs/Workspace#workspace)
+
+위 세팅이 끝나면 Tuist 설치 확인하기
+```cmd
+tuist install
+```
+
+아래 명령어로 workspace 생성하기
+```cmd
+tuist generate
+```
+<img width="253" alt="스크린샷 2024-05-20 오후 12 52 25" src="https://github.com/mash-up-kr/gabbangzip-iOS/assets/101619749/44af4ca0-6f85-4c81-b132-a7445780afe0">
+
 ### 🔗 참고 링크
 - [🩵 Tuist Git Link](https://github.com/tuist/tuist)
