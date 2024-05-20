@@ -176,20 +176,37 @@ Git에 Package 예시 참고해서 이름 체크하기
 
 > [예시: TCA git/Package.swift](https://github.com/pointfreeco/swift-composable-architecture/blob/main/Package.swift)
 
-## 6️⃣ Workspace 생성하기
-
-> [Tuist WorkSpace](https://docs.tuist.io/generated/structs/Workspace#workspace)
-
-위 세팅이 끝나면 Tuist 설치 확인하기
+위 세팅이 끝나면 Tuist 설치하여 정상 설치 확인하기
 ```cmd
 tuist install
 ```
+
+## 6️⃣ Workspace 최초 생성하기
+
+> [Tuist WorkSpace](https://docs.tuist.io/generated/structs/Workspace#workspace)
+
+![image](https://github.com/mash-up-kr/gabbangzip-iOS/assets/101619749/63347f97-9cba-4f2f-8ce4-108210b5000a)
 
 아래 명령어로 workspace 생성하기
 ```cmd
 tuist generate
 ```
 <img width="253" alt="스크린샷 2024-05-20 오후 12 52 25" src="https://github.com/mash-up-kr/gabbangzip-iOS/assets/101619749/44af4ca0-6f85-4c81-b132-a7445780afe0">
+
+## 7️⃣ 공유 작업 하기
+
+1. 본인이 최초 해당 레포 클론했다?
+```cmd
+make bootstrap
+```
+2. 변경된 사항이나 적용한걸로 다시 tuist 돌려서 프로젝트 오픈하고 싶다?
+```cmd
+make generate
+```
+3. tuist 설정 변경이나 추가하고 싶다? 
+```cmd
+tuist edit
+```
 
 ### 🔗 참고 링크
 - [🩵 Tuist Git Link](https://github.com/tuist/tuist)
